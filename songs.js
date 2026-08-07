@@ -917,7 +917,7 @@ R: Očko mala len jedno, aj na tom mala beľmo, vlasy mala sivé, nohy mala kriv
 
 5. Keď skladá a vije to perečko, [:keď skladá a vije to perečko horí od ľúbosti jej srdiečko.:] 
 
-6.[:Za rána, hockedy pierko mu dá, za rána hockedy pierka mu dá, mladého dievčaťa vydať škoda.:]`
+6.Za rána, hockedy pierko mu dá, [:za rána hockedy pierka mu dá, mladého dievčaťa vydať škoda.:]`
   },
  {
     id: '84',
