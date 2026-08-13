@@ -940,9 +940,9 @@ R: Očko mala len jedno, aj na tom mala beľmo, vlasy mala sivé, nohy mala kriv
   {
     id: '86',
     nazov: "Pochvaľen Pan Ježiš",
-    text: `1. Pochvaľen Pan Ježiš, jakô še tu moče, kie tu nad džveřami švientego nimoče.
+    text: `1. [:Pochvaľen Pan Ježiš, jakô še tu moče,:] [: kie tu nad džveřami švientego nimoče.:]
 
-2. Jak nos radži moče, tak nos přivitoče, dojče kôňom šecky a nom gôřolecky.`
+2. [:Jak nos radži moče, tak nos přivitoče,:] [:dojče koňom šecky a nom gôřolecky.:]`
   },
   {
     id: '87',
