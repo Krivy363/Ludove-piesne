@@ -522,7 +522,7 @@ Refr.: Má roztomilá Maruško, pojď si se mnou na lůžko, má roztomilá Maru
 
 2. Keď muzika začína hrať, musím sa vám poďakovať. [:Poďakovať za výchovu, keď odchádzam navždy z domu.:]
 
-3. Otecko môj, tvoje rúčky, prešli ti už viacej rôčky, [:tys nás všetkých potešovala láskou nás obdaroval.:]
+3. Otecko môj, tvoje rúčky, prešli ti už viacej rôčky, [:tys nás všetkých potešoval a láskou nás obdaroval.:]
 
 4. Skláňam sa k vám, mamka moja, prvé boli vaše slová, [:spí dieťatko, spí do rána, ja ťa prídem vzbudiť sama.:]
 
