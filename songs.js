@@ -1501,5 +1501,21 @@ R: Severní vítr je krutý, počítej lásko má s tím. K nohám ti dám zlat�
 
 5. A kedz najdzem švarne dzifče, počarovne gavaľirče, [:povedzem ju k oltaru, dze mi budze jak v kraju.:]`
   },
+  {
+    id: '141',
+    nazov: "Kdeže si Anička",
+    text: `1. [:Kdeže si Anička, kdes tú vodu brala.:] [:Tá vodička bola, tá vodička bola, bola čarovaná.:]
+
+2. [:Nečarovala som, ani moja mati.:] [:Lež ju čarovali, lež ju čarovali moje modré oči.:]
+
+3. [:Pozri sa, Anička, na vysokú vežu,:] [:ako ti slobodu, ako ti slobodu do uzlíčka viažu.:]
+
+4. [:Viažu ti ju, viažu, na štyri uzlíčky,:] [:už ju nerozviažu, už ju nerozviažu tie tvoje ručičky.:]
+
+5. [:Pozri sa, Anička, na ten suchý topoľ,:] [:až sa rozzelená, až sa rozzelená, potom ja budem tvoj.:]
+
+6. [:Ťažko sa rozvíja suchá topolina,:] [:ťažšie sa vydáva, ťažšie sa vydáva chudobná dievčina.:]`
+  },
+
   
 ];
