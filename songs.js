@@ -1516,6 +1516,17 @@ R: Severní vítr je krutý, počítej lásko má s tím. K nohám ti dám zlat�
 
 6. [:Ťažko sa rozvíja suchá topolina,:] [:ťažšie sa vydáva, ťažšie sa vydáva chudobná dievčina.:]`
   },
+  {
+    id: '142',
+    nazov: "Já jsem malý kominíček",
+    text: `1. Já jsem malý kominíček šupsajdá, svého mistra pomocníček šupsajdá, [:své řemeslo dobře znám, každý komín vymetám, každý komín vymetám štětkou.:]
+
+2. Jednoho dne za svítání šupsajdá, šel jsem za svým povoláním šupsajdá [:jedna paní nespala, z okna na mě volala, z okna na mě volala pojď sem.:]
+
+3. Pojď sem malý kominíčku šupsajda, pojď do mého pokojíčku šupsajda, [:tam já ti něco povím, vymeteš mě můj komín, vymeteš mě můj komín štětkou.:]
+
+4. Ježišmarja, to byl komín šupsajdá, jakému já nerozumím šupsajdá, [:zarostlej by jako les, nadřel jsem se jako pes, nadřel jsem se jako pes, štětkou.:]`
+  },
 
   
 ];
