@@ -1527,6 +1527,17 @@ R: Severní vítr je krutý, počítej lásko má s tím. K nohám ti dám zlat�
 
 4. Ježišmarja, to byl komín šupsajdá, jakému já nerozumím šupsajdá, [:zarostlej by jako les, nadřel jsem se jako pes, nadřel jsem se jako pes, štětkou.:]`
   },
+  {
+    id: '143',
+    nazov: "Na Brezovej",
+    text: `1. [:Na Brezovej pri kostole lipka zelená,:] [:stoja pri nej mládenci s panenkami vo venci, muzika im hrá.:]
+
+2. [:A tá teta Bôžiková peknú dcéru má.:] [:Poďme ku nej, mládenci, veď sme všetci jak srnci, jednému ju dá.:]
+
+3. [:A keď sme my ku nej prišli, dať ju nechcela.:] [:Dala ju Janíčkovi, švárnemu šuhajkovi, tomu ju dala.:]
+
+4. [:Chodia chlapci po Brezovej, klopú na dvere.:] [:Spíš, má milá, či čuješ, či ma verne miluješ, otvor mi dvere.:]`
+  },
 
   
 ];
